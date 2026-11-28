@@ -15,11 +15,11 @@ const experiences = [
   {
     number: "02",
     year: "May 2026 - July 2026",
-    role: "E-Commerce Intern",
+    role: "E-Commerce Intern (Fixed-Term)",
     company: "OZInfo Tech",
     location: "Kausaltar, Kathmandu",
     description:
-      "Worked with e-commerce product listings, branded content, social media content, AI-assisted creative workflows and digital marketing activities.",
+      "Worked on Shopify product listings and online store management while creating branded graphics using Canva, editing promotional videos, and producing AI-generated video content. Gained hands-on experience in visual content creation, product presentation, and digital marketing workflows.",
   },
   {
     number: "03",
@@ -29,16 +29,6 @@ const experiences = [
     location: "Putalisadak, Kathmandu",
     description:
       "Managed student applications, documentation, records, communication and admission processes and supported front desk operations, documentation and client communication.",
-  },
-
-  {
-    number: "04",
-    year: "August 2024 — July 2025",
-    role: "Lab Assistant",
-    company: "HPPCL",
-    location: "Jadibuti, Kathmandu",
-    description:
-      "Maintained laboratory documentation, inventory and supported equipment workflows.",
   },
 ];
 
