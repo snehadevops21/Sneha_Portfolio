@@ -45,10 +45,10 @@ function Contact() {
             </p>
 
             <a
-              href="mailto:p.snehapnp@gmail.com"
+              href="mailto:sneha.devops21@gmail.com"
               className="contact-email"
             >
-              p.snehapnp@gmail.com
+              sneha.devops21@gmail.com
               <span>↗</span>
             </a>
           </motion.div>
@@ -65,7 +65,7 @@ function Contact() {
 
           {/* EMAIL */}
 
-          <a href="mailto:p.snehapnp@gmail.com">
+          <a href="mailto:sneha.devops21@gmail.com">
             <span className="contact-link-number">01</span>
 
             <span>EMAIL</span>
@@ -88,7 +88,7 @@ function Contact() {
           {/* WORK COLLECTION */}
 
           <a
-            href="https://myworkcollection-ugpbcbc5hw76bwqhulbggo.streamlit.app/"
+            href="https://my-works-5hb4.onrender.com/"
             target="_blank"
             rel="noopener noreferrer"
           >

@@ -38,7 +38,7 @@ function Footer() {
 
 
           <a
-            href="mailto:p.snehanp@gmail.com"
+            href="mailto:sneha.devops21@gmail.com"
             className="footer-talk"
           >
             LET'S TALK
@@ -95,7 +95,7 @@ function Footer() {
             <a href="https://www.linkedin.com/in/sneha-pokharel-51a515412/" target="_blank" rel="noopener noreferrer">
               LinkedIn
             </a>
-            <a href="mailto:p.snehanp@gmail.com">
+            <a href="mailto:sneha.devops21@gmail.com">
               Email Me
             </a>
 

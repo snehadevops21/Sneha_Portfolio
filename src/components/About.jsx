@@ -63,7 +63,7 @@ function About() {
             </p>
 
             <a
-              href="https://myworkcollection-ugpbcbc5hw76bwqhulbggo.streamlit.app/"
+              href="https://my-works-5hb4.onrender.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="collection-link"
