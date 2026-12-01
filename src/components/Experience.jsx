@@ -4,7 +4,7 @@ const experiences = [
 
     {
     number: "01",
-    year: "August 2026",
+    year: "July 2026 - November 2026",
     role: "Video Editor",
     company: "De Blaze Nepal",
     location: "Gwarko, Lalitpur",
@@ -14,15 +14,6 @@ const experiences = [
 
   {
     number: "02",
-    year: "May 2026 - July 2026",
-    role: "E-Commerce Intern (Fixed-Term)",
-    company: "OZInfo Tech",
-    location: "Kausaltar, Kathmandu",
-    description:
-      "Worked on Shopify product listings and online store management while creating branded graphics using Canva, editing promotional videos, and producing AI-generated video content. Gained hands-on experience in visual content creation, product presentation, and digital marketing workflows.",
-  },
-  {
-    number: "03",
     year: "September 2025 — May 2026",
     role: "Admission Officer",
     company: "Dynamic Universe Education",
