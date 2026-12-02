@@ -7,31 +7,42 @@ const featuredWork = [
     title: "Web Experiences",
     description:
       "Responsive websites and digital experiences built with modern web technologies.",
-    link: "https://myworkcollection-ugpbcbc5hw76bwqhulbggo.streamlit.app/?category=websites",
+    link: "https://my-works-5hb4.onrender.com/web-dev",
   },
-  {
+
+
+    {
     number: "02",
+    category: "VIDEO EDITING",
+    title: "Video Editing",
+    description:
+      "Professional video editing and post-production services.",
+    link: "https://my-works-5hb4.onrender.com/social-ads",
+  },
+
+  {
+    number: "03",
     category: "GRAPHIC DESIGN",
     title: "Visual Design",
     description:
       "Creative graphics, layouts, branding visuals and digital design work.",
-    link: "https://myworkcollection-ugpbcbc5hw76bwqhulbggo.streamlit.app/?category=graphic-design",
+    link: "https://my-works-5hb4.onrender.com/graphic-design",
   },
   {
-    number: "03",
+    number: "04",
     category: "AI VIDEO",
     title: "AI Video",
     description:
       "AI-assisted visual storytelling, creative concepts and experimental video work.",
-    link: "https://myworkcollection-ugpbcbc5hw76bwqhulbggo.streamlit.app/?category=ai-video",
+    link: "https://my-works-5hb4.onrender.com/ai-video",
   },
   {
-    number: "04",
+    number: "05",
     category: "CONTENT CREATION",
     title: "Content",
     description:
       "Social content, video editing and creative content made for digital platforms.",
-    link: "https://myworkcollection-ugpbcbc5hw76bwqhulbggo.streamlit.app/?category=my-content",
+    link: "https://my-works-5hb4.onrender.com/my-content",
   },
 ];
 

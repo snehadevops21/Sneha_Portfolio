@@ -63,7 +63,7 @@ function Hero() {
         >
           <motion.img
             src="/me.png"
-            alt="Ishnu"
+            alt="Ishnuuu"
             className="hero-image"
             animate={{
               y: [0, -12, 0],
