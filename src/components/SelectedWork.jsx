@@ -16,7 +16,7 @@ const featuredWork = [
     category: "VIDEO EDITING",
     title: "Video Editing",
     description:
-      "Professional video editing and post-production services.",
+      "End-to-end video shooting and commercial ad editing in CapCut Pro, crafting high converting short form reels and product promos.",
     link: "https://my-works-5hb4.onrender.com/social-ads",
   },
 
