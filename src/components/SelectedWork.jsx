@@ -7,7 +7,7 @@ const featuredWork = [
     title: "Web Experiences",
     description:
       "Responsive websites and digital experiences built with modern web technologies.",
-    link: "https://my-works-5hb4.onrender.com/web-dev",
+    link: "https://my-works-cyan.vercel.app/web-dev",
   },
 
 
@@ -17,7 +17,7 @@ const featuredWork = [
     title: "Video Editing",
     description:
       "End-to-end video shooting and commercial ad editing in CapCut Pro, crafting high converting short form reels and product promos.",
-    link: "https://my-works-5hb4.onrender.com/social-ads",
+    link: "https://my-works-cyan.vercel.app/social-ads",
   },
 
   {
@@ -26,7 +26,7 @@ const featuredWork = [
     title: "Visual Design",
     description:
       "Creative graphics, layouts, branding visuals and digital design work.",
-    link: "https://my-works-5hb4.onrender.com/graphic-design",
+    link: "https://my-works-cyan.vercel.app/graphic-design",
   },
   {
     number: "04",
@@ -34,7 +34,7 @@ const featuredWork = [
     title: "AI Video",
     description:
       "AI-assisted visual storytelling, creative concepts and experimental video work.",
-    link: "https://my-works-5hb4.onrender.com/ai-video",
+    link: "https://my-works-cyan.vercel.app/ai-video",
   },
   {
     number: "05",
@@ -42,7 +42,7 @@ const featuredWork = [
     title: "Content",
     description:
       "Social content, video editing and creative content made for digital platforms.",
-    link: "https://my-works-5hb4.onrender.com/my-content",
+    link: "https://my-works-cyan.vercel.app/my-content",
   },
 ];
 
@@ -239,7 +239,7 @@ function SelectedWork() {
 
 
           <a
-            href="https://my-works-5hb4.onrender.com/"
+            href="https://my-works-cyan.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
           >

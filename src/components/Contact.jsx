@@ -88,7 +88,7 @@ function Contact() {
           {/* WORK COLLECTION */}
 
           <a
-            href="https://my-works-5hb4.onrender.com/"
+            href="https://my-works-cyan.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
           >
